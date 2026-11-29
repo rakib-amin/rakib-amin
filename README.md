@@ -1,12 +1,39 @@
-### Hi, I'm Rakib 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Terminal: whoami. Rakib Amin, Senior Software Engineer. Test automation, performance engineering, distributed systems.">
+</p>
 
-Senior software engineer in Ottawa with 10+ years in test automation, performance engineering and distributed-systems quality across Canada, Singapore and Bangladesh. Co-author of two IEEE papers on Android malware detection. Currently building AI-assisted test-generation tooling.
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="Player stats: 10+ years experience, led a team of 10 engineers, 6,000+ test suite, 2 IEEE papers.">
+</p>
 
-🌐 [rakib-amin.github.io](https://rakib-amin.github.io)
+<p align="center">
+  <img src="assets/map.svg" width="100%" alt="Career map: Dhaka 2015 QA Engineer at Therap, Singapore 2018 Tech Lead at Shopee, Montreal 2022 Automation Developer at OneSpan, Ottawa 2024 Senior SDET at Zenni, Ottawa 2025 Senior Software Developer at Kinaxis.">
+</p>
 
----
+#### 🎮 Current quest
 
-#### Experience
+Building an AI-assisted agent that writes functional test plans, and the performance test architecture for a hybrid distributed query engine.
+
+<p align="center">
+  <img src="assets/inventory.svg" width="100%" alt="Skills: Java, Python, TypeScript, Playwright, Selenium, Appium, Espresso, REST Assured, PactJS, k6, Gatling, Locust, Jenkins, GitHub Actions, GitLab CI, Kubernetes, Terraform, AWS EKS.">
+</p>
+
+#### 🏆 Achievements unlocked
+
+- **IEEE ICC 2016:** *Behavioral malware detection approaches for Android.* M. R. Amin, M. Zaman, M. S. Hossain, M. Atiquzzaman. [doi](https://doi.org/10.1109/ICC.2016.7511573)
+- **NSysS 2015:** *Malware detection in Android by network traffic analysis.* M. Zaman, T. Siddiqui, M. R. Amin, M. S. Hossain. [doi](https://doi.org/10.1109/NSysS.2015.7043530)
+
+#### 🕹️ Side quests
+
+| Repo | What it is |
+| --- | --- |
+| [jemon](https://github.com/rakib-amin/jemon) | Search your own videos in plain English. FastAPI + CLIP + ChromaDB, with an Android client. |
+| [reportdroid](https://github.com/rakib-amin/reportdroid) | HTML reports and error analysis from Jenkins' test result API (Python, Bash) |
+| [automation-trio](https://github.com/rakib-amin/automation-trio) | UI, API and load tests in one boilerplate: Selenium, Appium, REST Assured, Gatling |
+| [Beacon](https://github.com/rakib-amin/Beacon) | Android app that tracks traffic jams (Google Maps API) |
+
+<details>
+<summary><b>📜 Full quest log</b> (the CV version)</summary>
 
 **Kinaxis** · Senior Software Developer · Jan 2025 to present
 - Built an AI-assisted agent that generates functional test plans for a data-management engine
@@ -32,25 +59,8 @@ Senior software engineer in Ottawa with 10+ years in test automation, performanc
 - Led web automation for 5 business modules (Selenium, Java, REST APIs)
 - Ran release regressions for 18 releases, plus security and performance testing (OWASP ZAP, JMeter)
 
-#### Publications
+</details>
 
-- **M. R. Amin**, M. Zaman, M. S. Hossain, M. Atiquzzaman. *Behavioral malware detection approaches for Android.* IEEE ICC 2016. [doi](https://doi.org/10.1109/ICC.2016.7511573)
-- M. Zaman, T. Siddiqui, **M. R. Amin**, M. S. Hossain. *Malware detection in Android by network traffic analysis.* NSysS 2015. [doi](https://doi.org/10.1109/NSysS.2015.7043530)
-
-#### Projects
-
-| Repo | What it is |
-| --- | --- |
-| [jemon](https://github.com/rakib-amin/jemon) | Search your own videos in plain English. FastAPI + CLIP + ChromaDB, with an Android client. |
-| [reportdroid](https://github.com/rakib-amin/reportdroid) | HTML reports and error analysis from Jenkins' test result API (Python, Bash) |
-| [automation-trio](https://github.com/rakib-amin/automation-trio) | UI, API and load tests in one boilerplate: Selenium, Appium, REST Assured, Gatling |
-| [Beacon](https://github.com/rakib-amin/Beacon) | Android app that tracks traffic jams (Google Maps API) |
-
-#### Skills
-
-**Languages:** Java · Python · TypeScript
-**Automation:** Playwright · Selenium · REST Assured · PactJS · Appium · Espresso · UiAutomator · XCTest · JUnit · TestNG
-**Performance:** k6 · Gatling · Locust
-**CI/CD:** Jenkins · GitLab CI · Bitbucket CI · GitHub Actions
-**Cloud:** AWS EKS · AWS ECS · Kubernetes · Terraform
-**Databases:** MySQL · Oracle PL/SQL
+<p align="center">
+  <a href="https://rakib-amin.github.io"><img src="assets/footer.svg" width="100%" alt="Thanks for playing. Press start to connect: rakib-amin.github.io"></a>
+</p>
