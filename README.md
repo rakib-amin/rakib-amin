@@ -1,4 +1,6 @@
-<img src="assets/terminal.svg" width="100%" alt="Rakib Amin, Senior Software Engineer in Ottawa. Test automation, performance engineering, distributed-systems quality. Experience: Kinaxis (2025), Zenni Canada (2024), OneSpan (2022), Shopee (2018), Therap BD (2015). Skills: Java, Python, TypeScript, Playwright, Selenium, Appium, Espresso, REST Assured, PactJS, k6, Gatling, Locust, Jenkins, GitHub Actions, GitLab CI, Kubernetes, Terraform, AWS.">
+<a href="https://rakib-amin.github.io"><img src="assets/terminal.svg" width="100%" alt="Rakib Amin, Senior Software Engineer in Ottawa. Test automation, performance engineering, distributed-systems quality. Experience: Kinaxis (2025), Zenni Canada (2024), OneSpan (2022), Shopee (2018), Therap BD (2015). Skills: Java, Python, TypeScript, Playwright, Selenium, Appium, Espresso, REST Assured, PactJS, k6, Gatling, Locust, Jenkins, GitHub Actions, GitLab CI, Kubernetes, Terraform, AWS."></a>
+
+Try the interactive version at **[rakib-amin.github.io](https://rakib-amin.github.io)**.
 
 **Publications**
 
